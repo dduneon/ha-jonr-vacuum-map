@@ -1,0 +1,20 @@
+{
+  "domain": "jonr_map",
+  "name": "로봇청소기 지도",
+  "after_dependencies": [
+    "xiaomi_home"
+  ],
+  "codeowners": [
+    "@dduneon"
+  ],
+  "config_flow": true,
+  "dependencies": [
+    "http"
+  ],
+  "documentation": "https://github.com/dduneon/ha-jonr-vacuum-map",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/dduneon/ha-jonr-vacuum-map/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}

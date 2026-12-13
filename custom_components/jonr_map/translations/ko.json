@@ -1,0 +1,14 @@
+{
+  "config": {
+    "progress": {
+      "scan": "미홈 앱으로 아래 QR 코드를 스캔하고 로그인을 승인하세요. 약 3분 안에 해야 합니다.\n\n![QR]({qr})"
+    },
+    "abort": {
+      "already_configured": "이미 설정되어 있습니다.",
+      "no_robot": "Xiaomi Home에서 지도를 지원하는 로봇청소기를 찾지 못했습니다.",
+      "cannot_connect": "샤오미 로그인 서버에 연결하지 못했습니다.",
+      "qr_timeout": "QR 로그인이 완료되지 않았습니다. 다시 시도하세요.",
+      "reauth_successful": "다시 로그인했습니다."
+    }
+  }
+}

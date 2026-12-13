@@ -1,0 +1,14 @@
+{
+  "config": {
+    "progress": {
+      "scan": "Scan this QR code with the Mi Home app and approve the login (about 3 minutes).\n\n![QR]({qr})"
+    },
+    "abort": {
+      "already_configured": "Already configured.",
+      "no_robot": "No supported robot vacuum found in Xiaomi Home.",
+      "cannot_connect": "Could not reach the Xiaomi login server.",
+      "qr_timeout": "QR login did not finish. Try again.",
+      "reauth_successful": "Logged in again."
+    }
+  }
+}
